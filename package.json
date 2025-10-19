@@ -1,0 +1,19 @@
+{
+  "name": "AutoPin",
+  "version": "1.1.0",
+  "description": "A extension to autopin audible tabs",
+  "main": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "run": "web-ext run",
+    "lint": "web-ext lint",
+    "build": "web-ext build"
+  },
+  "keywords": ["firefox", "extension", "tabs", "pin"],
+  "author": "A374377",
+  "license": "GPL-3.0",
+  "packageManager": "pnpm@10.16.1",
+  "devDependencies": {
+    "web-ext": "^8.10.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": { "license": "GPL-3.0-only" },
+  "categories": { "firefox": ["tabs"] },
+  "contributions_url": "https://paypal.me/A254179",
+  "requires_payment": false,
+  "homepage": {
+    "en-US": "https://github.com/supercentinel/AutoPinPlay"
+  },
+  "support_email": {
+    "en-US": "none@nowhere.com"
+  }
+}
